@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+.venv/
+作业/测试图/
+作业/demo/
+作业/report_assets/
+作业/tables_x4/
